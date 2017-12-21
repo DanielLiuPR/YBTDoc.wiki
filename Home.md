@@ -2,7 +2,7 @@
 
 大纲：
 
-* 人寿保险基础
+[人寿保险基础](https://github.com/DanielLiuPR/YBTDoc.wiki.git)
 * 银保业务
 * 银保通系统初步
 * 各银行渠道
